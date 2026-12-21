@@ -72,10 +72,6 @@ The following plots were created:
 5. Box Plot - Category-wise Sales Distribution
 6. Pie Chart - Payment Method Distribution
 7. Line Plot - Daily Sales Trend
-8. Count Plot - Category-wise Transaction Count
-9. Heatmap - Correlation Analysis
-10. Stacked Bar Plot - City vs Category Sales
-
 
 Conclusion:
 
